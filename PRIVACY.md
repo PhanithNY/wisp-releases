@@ -1,6 +1,6 @@
 # Wisp privacy policy
 
-Last updated: October 10, 2026
+Last updated: December 27, 2026
 
 ## Monitoring stays on your Mac
 
@@ -17,6 +17,12 @@ Wisp saves overall CPU and memory snapshots once per minute in its local Applica
 ## Your controls
 
 You can delete saved monitoring history in Wisp Settings. New snapshots continue to be recorded while monitoring runs. Launch at login is optional and off until you enable it. Use Quit Wisp Completely to stop monitoring, including the menu bar.
+
+## Xcode storage scans
+
+When you start a scan in Disk, Wisp reads file names, sizes, and modification dates across eight Xcode storage categories: DerivedData, Archives, Xcode Caches, Device Support, Device Logs, Simulator Caches (safe per-device cache, log, diagnostic, and MobileAsset subdirectories only; never simulator user app data or OS runtimes), Xcode Previews, and Package Caches. It also performs bounded, read-only reads of small archive `Info.plist` files (to display app names, versions, and archive dates) and simulator `device.plist` files (to display device name and runtime and verify that a simulator is shut down). Regular file contents are not read, and scanning does not modify or remove files.
+
+If you select one or more results and choose to delete them, Wisp reviews their metadata and displays every exact path and the category consequences. Only confirming **Move to Trash** starts moving those items; Wisp never selects or deletes files automatically and never empties Trash. Before each move, Wisp revalidates the reviewed metadata, canonical paths, simulator shutdown state where applicable, and known running Xcode or build-tool activity (whole archives with a recorded creation date at least 90 days old may move while Xcode is open). Scan results stay in memory and are released when you leave Disk or close the dashboard; they are not added to monitoring history or sent off-device. Custom folder access is stored locally as security-scoped bookmarks (multi-root categories may store multiple bookmarks). New folder selections allow reading and user-confirmed Trash moves; existing read-only bookmarks remain read-only until you select the folder again to grant write access. Choosing Use Default in Locations removes the saved bookmarks for that category.
 
 ## Downloads and support
 
