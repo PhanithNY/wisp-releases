@@ -13,6 +13,7 @@ This repository hosts compiled releases and release notes. App source code is ma
 - A menu bar dashboard and local CPU/memory history.
 - Optional Dock icon: turn off **Show Dock icon** in Settings → Appearance to keep it hidden, including while windows are open. The preference is remembered after relaunch.
 - Per-app activity and hardware readings where macOS and the hardware permit access.
+- On-demand **Xcode Storage** inventory on the Disk page across eight Trash-safe developer storage categories (DerivedData, Archives, Xcode Caches, Device Support, Device Logs, shutdown Simulator Caches, stopped Xcode Previews, and Package Caches) with exact-path review before Move to Trash. Wisp never deletes files automatically or empties Trash.
 - No accounts, advertising, telemetry or monitoring data uploads.
 
 Sensor and process coverage varies by Mac and macOS version. Missing readings are shown as unavailable.
